@@ -1,3 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <updates>
+  <update>
+    <name>System - Smart Cookie Consent</name>
+    <description>Smart Cookie Consent 1.2.0 for Joomla 6.2.2 and later in the Joomla 6 series.</description>
+    <element>cookienotice</element>
+    <type>plugin</type>
+    <folder>system</folder>
+    <client>site</client>
+    <version>1.2.0</version>
+    <infourl title="Release notes">https://github.com/JoomTheme-Extensions/SmartCookieConsent/releases/tag/v1.2.0</infourl>
+    <changelogurl>https://raw.githubusercontent.com/JoomTheme-Extensions/SmartCookieConsent/main/updates/changelog.xml</changelogurl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/SmartCookieConsent/releases/download/v1.2.0/plg_system_cookienotice_1.2.0.zip</downloadurl>
+    </downloads>
+    <sha256>75ab938bf5f093c17bf82d3220ce51d8706fc48982142dfd580971d1b2d54d50</sha256>
+    <tags><tag>stable</tag></tags>
+    <maintainer>JoomTheme Extensions</maintainer>
+    <maintainerurl>https://joomlatr.org</maintainerurl>
+    <targetplatform name="joomla" version="6\.(?:2\.(?:[2-9]|[1-9][0-9]+)|(?:[3-9]|[1-9][0-9]+)\.[0-9]+)(?:$|-)"/>
+    <php_minimum>8.3.0</php_minimum>
+  </update>
 </updates>
